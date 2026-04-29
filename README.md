@@ -147,8 +147,7 @@ jupyter notebook notebooks/revenue_prediction_analysis.ipynb
 
 ## Report
 
-Full written analysis (in Spanish), including ROC curves, confusion matrices, feature importance tables, and ablation results: [`docs/report.pdf`](docs/report.pdf).
-
+Full written analysis (in Spanish), including ROC curves, confusion matrices, feature importance tables, and ablation results: 
 ---
 
 ## License
@@ -157,6 +156,6 @@ MIT — see [LICENSE](LICENSE).
 
 ## Author
 
-**[Jaobo Camargo]** — [LinkedIn](https://linkedin.com/in/jacobocamargo) ·
+**Jacobo Camargo** — [LinkedIn](https://linkedin.com/in/jacobocamargo) · [GitHub](https://github.com/JacoboCamargo)
 
 > Originally developed as a coursework project; refactored and documented for portfolio.
