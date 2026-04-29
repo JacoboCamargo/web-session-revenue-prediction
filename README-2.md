@@ -157,6 +157,6 @@ MIT — see [LICENSE](LICENSE).
 
 ## Author
 
-**[Your Name]** — [LinkedIn](https://linkedin.com/in/your-handle) · [GitHub](https://github.com/your-username)
+**[Jaobo Camargo]** — [LinkedIn](https://linkedin.com/in/jacobocamargo) ·
 
 > Originally developed as a coursework project; refactored and documented for portfolio.
